@@ -14,6 +14,7 @@ function findSecondLargest(number){
 	
 }
 
+
 function findSecondLargest(number){
 	const number = []
 	let largestNumber = 0
