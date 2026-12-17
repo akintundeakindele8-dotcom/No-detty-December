@@ -1,13 +1,12 @@
 public class Spliting{
 	public static String[] splitWord(String word){
-			
-		return word.split("");
+		String
 	
 	}
 
 	
 	
 	public static void main(String[] args){
-		System.out.print(splitWord("I love programming"));
+		splitWord("I love programming");
 	}	
 }
